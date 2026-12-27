@@ -53,7 +53,7 @@ const MIN_ROWS = 100;
 const CHECK_FRESH_MS = 26 * 3600_000;
 
 const LISTS = [
-  { flag: "🇺🇸", name: "US internships and new grad", repo: "2027-internships-new-grad" },
+  { flag: "🇺🇸", name: "US internships and new grad", repo: "us-summer-internships-new-grad-2027" },
   { flag: "🇬🇧", name: "UK graduate jobs and placements", repo: "uk-graduate-jobs-2027" },
   { flag: "🇨🇦", name: "Canada new grad jobs and co-ops", repo: "canada-new-grad-jobs-2027" },
 ];

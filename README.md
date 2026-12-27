@@ -840,7 +840,7 @@ Every field · from employers' own careers pages · updated daily
 
 ---
 
-Age is days since the employer posted the role · ⭐ Star this repo to see new roles in your feed · 🇺🇸 [US internships and new grad](https://github.com/sawell-limited/2027-internships-new-grad) · 🇨🇦 [Canada new grad jobs and co-ops](https://github.com/sawell-limited/canada-new-grad-jobs-2027)
+Age is days since the employer posted the role · ⭐ Star this repo to see new roles in your feed · 🇺🇸 [US internships and new grad](https://github.com/sawell-limited/us-summer-internships-new-grad-2027) · 🇨🇦 [Canada new grad jobs and co-ops](https://github.com/sawell-limited/canada-new-grad-jobs-2027)
 
 Maintained by [Sawell](https://sawell.app/?utm_source=github&utm_medium=list&utm_campaign=uk-list). Rebuilt daily from employers' own career pages by `build.mjs`; edits to this file are overwritten.
 Found a closed or wrong role? [Report it](https://github.com/sawell-limited/uk-graduate-jobs-2027/issues/new?template=closed-role.yml).
